@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Star shape to make it look different from the default android -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,19l10.8,21.9L89,44.1L71.5,61.1L75.6,85L54,73.7L32.4,85L36.5,61.1L19,44.1L43.2,40.9L54,19z" />
+</vector>
